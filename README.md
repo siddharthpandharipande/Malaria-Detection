@@ -1,2 +1,93 @@
-# Malaria-Detection
-It is a Concolutional Neural networks(CNN) based application which is used to detect the leaf of a plant wether it has malaria or not 
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20260308181208+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260308181208+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2385
+>>
+stream
+Gat=,gNM>[&q0LUbbNWu0a('F<6nK=HJ4Wj][B8pb6p^)&n7##!76c&ok+dgOsiu/e)eLS#[m(Ic]E`Fr.t&j?4m-[6#V5b,U-En80gJfMa-ETMjpn/U-CY2K.K_c6F1AGKMe9!*k&t0gTGH;60s;#+K'h0#dRWj&^(hZ'$Nd$_gt6B[i_^IU2j$o/#UuVIFq)g-L]j=iX7>eTZQscD#"H'kNn%<s43cT$5q;;Ha^qnJj,X/n_2L":t<"=?6*i#h7-om,_@kBZ:W+6dkjVYd9KL/SIYO,PM7@9#8<fjaH;FYJfVE#q8fN)OXNnU,aq3?aZ9;KD8*jX-p<&)UM/L**V+2'X-\M62u]&<Zs"Z+*Z$hGT:E(9=K=%PTqnfq\tjK"Mtj0MVID%tg^@;t)pu!u*8o`DpIcUN^ONp'VY"t/j8Wgc'd]7RZ>?-&Whb^C7X4hn*'FcBkDi<-(R$,b)d!Og;09I%<OX.6=m$2$gb3u)IpK(P1_IQ'M!VLA%L9pgJ)CqF`#]$?:gdA)rl:cF?a+;Q#@:;tFD;!(>HRFg[B2<iA4:A\bE>mE^\gRKb*8`Ji]>N\b1K=p<p?']K;i`Beb>pFY:qh,K.rh?04IgiZi,HY2aKjf+1T5QN9Be"2CEK6(5Deg.Jtul8]B'p!K_DYJpA9[Z@l!QmB8ruFF6fYk@F2EX+smLM#&5acfdHEFgJ.!0cS9q3):WKHS`V6p2ZC]0F5X>2PiA@?Vq2@*?V'\j*5,gMAI_AH^84B8j(g#DY9=]j[?p6nQq&X&q+t\Mq<V4RX]f^J=U8N.f/@+q3@uY5!bh8Hf!+I0hrcinbLGQJW8[Te.H;*>`=:`8KsgWnT<sug6&?LR8o1,auE1n?E&e==9X';*nP8DBH.c@.J/$Yld@=M"1u1]fT=&V8NIeICo-ecDkNu_0cbMcJ^.guZ3DU3bPg.p23R>.>$+p@:-9R5>-;Z$@%LAp<c$kg'51dBUf"1lP')C-Q-QLO3D1[k9iejnW!L*h94OX%6B<?ml9`$CHJ3$h>4"dg@sAR0kL3J7f9Mfc0Wfo-oc4\a6A8Z])Q4omXg*)P4'$cH["Xe%8mR)?9"?cZH=M0ZpnT>U+mn9aX>>"$b(/@#OPifBF#>ChV*-(p`#i$#<_AcEYSZ^.S;XMOoG^_t[<CD(WFQ%CAu$fjL_Yb!3e]'F%_%Bc(33n:'6t[+NWV*sV=3u65I,ema?3]n!H>`XLF6D%j"Qt1dNOb_L&B(q02(\V8E<6kmZ9M%^p7mb>Uu=1It0A=NAp&7W^-4I]Kr4?h/b1,/0/J>,uL"/?a@Y"HuV72)*Jr'.;-1$"lj<lAEc$5,023;.6Q^\EqH.>\AjTZgig5<s4'%B][MoKs$LrlCAfn:U_Ei1hode&.p1qVElTHs^/1!L*eo9i/:*%F7!+\H)%FnSM#pqCqbfntcZFNZIn`/@T5;aclCjju[3W<=QDfRV*8nIebU,H'Nj99$1GKnh3/ja,q=^AY++*g^WI'?QiICch_2Lr!H?Xl=q$f]u0/5(Bcqd^u,7PiQ_s(!)6YV+XU]^N7XfSKkN,hT8\rph4_YW>D@9?Ns*)Hl1fi'f!B;4tuKRiS?hpa^=Z?@q-fp5)/kKbG!0\/)H9acC[R]b%U=#*i/Zq^Z+Z;9Mj<RTo9CDF.;U[FP4+JY3J7k6jOOnKb:IQW],Jd1k!-_>sP-^ZUUZCI8?Y8*6UA4QsZikEc:bGSMS.p3eOMQt1r2t[N*>N][<+J1G2#U[OD5`-BhH&.+bB=Of[RB.R0;FO5'Klif\Og\qoYfr%251fl6T\O0dTGMmu9SU?5V*K@,QHPFaMO?n9b-C0kX'E9F*F1u1r9@s=(ARDMJH%+(A),t27ofC+TT95'D,cLj^C9n<0AgF$/cq/H"'Rn=V1*+$BA]lh(;0+igphn7^*$)AW%::?iPhj03T0_/CW-:%h"MPOD_u>TV8,CK,k>5B<+s9"kd'Zo/N+Z4>Sn+#mqP@8)\\J#(lU2Y`,'*jAQ,NL!F6!Wrf)@]iF^sJA[:\!fs>i(1UrcZ@\ZG089,X;1T,JVk8<qT4H?ZC+)"kF)b>UN\\oFdNB+$W+`NK6<_$G2/5BAqPjE[rO<1k,dh/M<Vmb?3$W,2bcYUO-oK[E:_/*)"QoOt"bX4*X3o51,JmUkEgbun,m]PHY*^.__4@9MgRT/hY=_8DfM2E_&_JjJRVaFR+)t/rR@2L3``fnNYF18NaT-W2-RP8d[dg]PlaE(G?[c>P/m7c=K/L$8u86pA%BSAHh]>8%P2E)@U;t_2107C(_(X8]c#J;%+RlEMjs)I&j`gMl-r1\Lb"3^XUMg50U,*)A$r6fkt`QN-L:3sW_Fo0.o%ZuX/-JEAZ_d_9e5'kT#rrF%:Rcs~>endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2165
+>>
+stream
+Gat=+gQL;L&q-CUkbloijcOg%.4.iN@lrONB,sWFqr/EJKI"JY_#U,Uo%3>EhM.c4P=\A&RNV_*l-&=DAk2qd@J=&,6pL)&`LDt+Lis"1P>sr]J(*`>bo\n'Y]HA<dQGZ>MN_E_6ue+IYe5jls09V6)B4lR:!"_eD)V3Emc"[Y8VcbCKg3JHGa$DGKOHoX>30I[D%^%O*?L-EE;it(?aCb"d<lV1(7Vm+,KdV`UMn"C.F-s;[%P%]58$`e$8^C91D;L4\D=<:2:#t1470b[gXZ'@/H:INK69pp\B^21+FOYD\VBW?=A_XCmJf$cVV,^T-(BBprb(I&WuA08]`=E=@?s$=]6*WIh!bA(Gs]+%p%fc[`"YgWH<2tunFV<=[Eb9,+aph(iKZK4n_9//j>>#ba*bt[=+Z)%H(Lq@];OE>8NCg(k@I)YZEiur9VO)?FA=k0K^=%c^uM<JCK8_Q$LLVgS:oJ!5"\^1Q1Bj_VG[#+F?![gi@;p3.,8o0KkY=@'l;a!,hQH1/ZaPPd5'(JXasV91'd@tdlLA#(SqiF"@qag"lafMJUj&I7XuYeW_9FG>D6rfq#c&V'q_)F)hAPP657Jo35c60[K*P@!2sGqJY^9<4XVVk/0e;o@3,pse*7;^PHL%,LMS+7<`[45'!UJH"QCJY*s[<o2R4rH?(B$dj9f<'#umU5=^H]u8JEK:%\uD;7[p/n^,&m,i9RBtpX2)P9NAL.o&m7ppVq[E"`L?%p0_]*NKm[IWYY<@W(A$5ERo]6Z_XZ7.jL9D!%G&/kQ%eG-#U^kPf9*bGbRE+<<2GI<<dSV*3n+9=dOB7$^fH/4phUTD;-neU-QE\8;A2[a#-5#@#<8L?D6L-0G(1fHoWnC!pJ4BIZLR[G.fj*DubShTc$eCBqCQ`FnE-X@Jp<tLuS@$/&G)a!uIK&pBD="RQdI:l?:>6D0Q$/ZbI9.0H#Q3&iJ;qCq'iJW9d(1,>So3hQe,[eNdWq[$P"tl.&j<:A(ee:=X#1IHMt<m\.d_XgSsRHc_!JkMFQKgNGdf3dlm[PYT4UapX3S)nH]/6X&hrK,IL9$`[T06C?CGImVU%4%R3i.Eo+!aj#qX;K?u;U>SFd7+l84\PpLkI1,&h\eB\akh!<D+WP=47TZ-[ita52VJ.`WF<NmcAaPk[CtT]^p'kLIU'W9!;9!Q\BXOi.cuB<PLE-bmFVKd?AF*1ClDn=1No2lPA<69kH@ec)YVp,P4Gq,$&+A^fmH)`QLK#47LE50_bhF$U)BpYNR.h'92@tL*.9kZ6kN@->MPfX5n5@G%QDsqCVmJK#]?=MdKjbs;HKfuSh8+0&.[H\oF#1j,*I7fnW`32^*PoH3E0'_0+e(h6mhJ_-S`?7K(?Cr>D[34f$OPfB\,%m#(A\I<#MGmh8qY_rZ66u?kOeV;NtA!6CN)^i_'[_lNi*KS;R13QDXAKDRP9&0DS)o*knB<DBm(;f#;Rq*9(U0P*OCp;"'>M+>94g@_C3&TB4OT(#NM=/CCJ1[U/T+$<Q.e\@7W>U!"/&`W$JRRBhS;J,53?"IW9JLX*BhG+R375FJiq^[%an"l@[(ODqflS!95a4]7'5CeV=qo^Z$.sE8h!MCS#,F5/`ci5_QMBUP@<9[HHQc3Q18nq^t^1^bF9T<DcLI5gS?>IsRE9+nJtJSGQ4,B$p*>\t6nM.4h+9e>NRA/6Zg#A1NGoJMg90l*=)phmd3)gX9CI;r6o$XlTU/$FA"0lH18N1l#k)'+(g6I>"92Y\t+_d;#8<7SS0S_LDg1+'XbJ36A(KQ4m2c%PZ[8(/r-cJi9Q'GG_U+Q&9.0bA64EP;hXB@/QtJ*`Llgi"e$4,`@glMEC3MDieU'Y=uo&bWP%i3dj-dHcb.VS8KE:h_?D^c\>$"pM<.#+:H6.*L,&"(V^pg=pkl(j,EU]-e$-=*PFN_lTDkf`CY'73Z<0:Bl3:o!\)BG4R[nhJL\oZ2j:(Eq;e.b%[eI"!K$oW7U<Sp@7Hsn$m%*\#nZ3+JaP*!PLh\.q%nL0+8YrrgRH`^m\b9nlJZTG0/[UE=6ODO1>WDM41s#!R3(]R?a2EC$KgXb(4s_`?ibc=M)ZC1fX`*PjTB+^L:th(4/U2H,lFN(1XDEJ'#2i?QM>KO*6`CE4I^kQ3U4-R>PFh\rrK]/e;j~>endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000728 00000 n 
+0000000796 00000 n 
+0000001076 00000 n 
+0000001141 00000 n 
+0000003617 00000 n 
+trailer
+<<
+/ID 
+[<b0543921d4f6f4cd9d0a03a60c32efa4><b0543921d4f6f4cd9d0a03a60c32efa4>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 11
+>>
+startxref
+5874
+%%EOF
